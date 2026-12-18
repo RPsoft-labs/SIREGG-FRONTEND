@@ -6,6 +6,7 @@ Panel de gestión de gastos de SIREGG (React + Vite + TypeScript). Consume la AP
 | Carpeta / archivo | Contenido |
 | --- | --- |
 | `app/` | Código del panel. Ver [`app/README.md`](app/README.md). |
+| `docs/` | Arquitectura, contratos de la API, decisiones, última entrega y manual por rol. Ver [`docs/README.md`](docs/README.md). |
 | `docker-compose.yml` | Levanta panel y backend en el VPS detrás de Traefik (red `proxy-net`; requiere `../facturas-app` al lado). |
 | `.env.example` | Variables del despliegue (copiar como `.env`, nunca se sube a Git). |
 
