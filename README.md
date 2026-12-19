@@ -1,7 +1,7 @@
 # SIREGG — panel web
 
 Panel de gestión de gastos de SIREGG (React + Vite + TypeScript). Consume la API de
-[`facturas-app`](https://github.com/goldz9999/facturas-app) (NestJS + Supabase).
+[`Siregg-Backend`](https://github.com/RPsoft-labs/Siregg-Backend) (antes `facturas-app`) (NestJS + Supabase).
 
 | Carpeta / archivo | Contenido |
 | --- | --- |

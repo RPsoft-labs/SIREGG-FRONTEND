@@ -14,8 +14,10 @@ SIREGG registra y revisa los gastos de una o varias empresas. Los gastos entran 
 
 | Repo | Qué contiene |
 | --- | --- |
-| [`goldz9999/SIREGG`](https://github.com/goldz9999/SIREGG) (este) | Panel web (`app/`), `docker-compose.yml` de producción y esta documentación. |
-| [`goldz9999/facturas-app`](https://github.com/goldz9999/facturas-app) | Backend: API REST, WebSocket, bot de Telegram, IA y migraciones de base de datos. |
+| [`RPsoft-labs/SIREGG-FRONTEND`](https://github.com/RPsoft-labs/SIREGG-FRONTEND) (este) | Panel web (`app/`), `docker-compose.yml` de producción y esta documentación. |
+| [`RPsoft-labs/Siregg-Backend`](https://github.com/RPsoft-labs/Siregg-Backend) | Backend: API REST, WebSocket, bot de Telegram, IA y migraciones de base de datos. |
+
+Antes se llamaban `goldz9999/SIREGG` y `goldz9999/facturas-app`; GitHub redirige los enlaces antiguos. En el VPS las carpetas siguen llamándose `SIREGG` y `facturas-app`, y el `docker-compose.yml` espera ese nombre.
 
 ## Puesta en marcha rápida
 
